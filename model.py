@@ -15,7 +15,7 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
 MAX_TOKENS = 512
 
-
+ 
 class ModerationResult(TypedDict):
     label: str
     confidence: float
